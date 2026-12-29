@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sales Training Course</title>
+<meta name="claude:search" content="A short sales training course with lessons, practice tasks, customer role-plays and progress tracking. Covers prospecting, discovery, objections and closing.">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);--bg:#f3f1f8;--card:#fff;--ink:#231d3d;--mute:#645d7e;--line:#d8d3e8;--acc:#5538c8;--onacc:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#16122a;--card:#221c3d;--ink:#eeebfa;--mute:#aaa3c6;--line:#3a3260;--acc:#b0a0ff;--onacc:#16122a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#16122a;--card:#221c3d;--ink:#eeebfa;--mute:#aaa3c6;--line:#3a3260;--acc:#b0a0ff;--onacc:#16122a}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:560px;margin:auto;padding:16px}
+h1{font-size:1.4rem;margin:4px 0}h2{font-size:1.2rem}
+progress{width:100%;accent-color:var(--acc)}
+button{display:block;box-sizing:border-box;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin:8px 0;cursor:pointer}
+.primary{background:var(--acc);color:var(--onacc);border-color:var(--acc);text-align:center;font-weight:600}
+p.task{border-left:4px solid var(--acc);padding-left:12px}
+small{color:var(--mute)}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap">
+<style>
+:root,:root[data-theme=light]{--bg:#fff;--card:#fff;--ink:#0c1b33;--mute:#53617a;--line:#dde2ea;--acc:#d8a94a;--onacc:#0c1b33}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#09101d;--card:#111d34;--ink:#f1f4f9;--mute:#a3aec2;--line:#243049}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#09101d;--card:#111d34;--ink:#f1f4f9;--mute:#a3aec2;--line:#243049}
+body{font-family:Manrope,system-ui,sans-serif}
+main{max-width:680px;padding:24px}
+h1{font-size:2.4rem;font-weight:800;letter-spacing:-.035em;line-height:1.1}
+h2{font-weight:800;letter-spacing:-.02em;margin-top:32px}
+button{border-radius:4px;padding:16px;font-weight:600}
+button:not(:disabled):hover{border-color:var(--acc);.hero{background:#238636;color:#fff;border-radius:10px;padding:22px;margin:16px 0;font-size:1.3rem;font-weight:800;text-align:center}
+.tile{border:1px solid var(--line);border-left:6px solid #238636;border-radius:8px;padding:14px;margin:8px 0;font-weight:600}
+button.go{background:var(--acc);color:var(--onacc);font-size:1.25rem;padding:20px}
+button.step{border-left:6px solid var(--acc);font-size:1.1rem;transition:transform .15s}
+button.step:hover,button.step:active{transform:translateX(6px)}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--bg:#f6f1ea;--card:#fffaf4;--ink:#33291f;--mute:#6e6055;--line:#ddd0c0;--acc:#9a4f32;--onacc:#fff}
+body{background:linear-gradient(160deg,#f6f1ea,#ecdccb) fixed}
+#app>h1{background:linear-gradient(120deg,#5c3b2a,#9a4f32,#b9855f);color:#fff;border-radius:18px;padding:30px 22px}
+progress{height:14px;accent-color:#9a4f32}
+button{border-radius:14px;box-shadow:0 8px 18px -12px rgba(70,40,20,.6)}
+button.step:nth-of-type(odd){background:#f1e3d3}
+.hero{background:#9a4f32}
+.tile,button.step{border-left-color:#9a4f32}
+@media(prefers-reduced-motion:no-preference){
+#app>*{animation:in .45s both}
+button.step:nth-of-type(2n){animation-delay:.1s}
+button.go{animation:beat 1.8s ease-in-out infinite}}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+@keyframes beat{50%{transform:scale(1.03)}}
+#app>h1{background:#3b281e url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='90'%3E%3Cpath d='M10 10h90v45H45L25 72V55H10z' fill='%23d9a066'/%3E%3Cpath d='M75 35h95v38h-12v14l-18-14H75z' fill='%23f1e3d3'/%3E%3C/svg%3E") no-repeat right 16px top 16px;color:#fff;border-radius:24px;padding:124px 22px 26px;font-size:2.6rem}
+button.step{position:relative;padding:22px 18px;margin:18px 0;border:0;color:#fff;font-size:1.25rem;font-weight:800}
+button.step:nth-of-type(n){background:#9a4f32}
+button.step:nth-of-type(5n+1){background:#5c3b2a}
+button.step:nth-of-type(5n+2){background:#7d5a44}
+button.step:nth-of-type(5n+4){background:#8a6a3f}
+button.step:nth-of-type(5n){background:#6d4a52}
+button.step::after{content:"";position:absolute;left:34px;bottom:-19px;height:18px;border-left:4px dotted #b9855f}
+button.step:last-of-type::after{display:none}
+.scene{background:#fbe3c4;border-radius:24px;padding:14px 8px 0;margin:16px 0;overflow:hidden}
+.scene svg{display:block;width:100%}
+button.step:nth-of-type(n){background:#c8553d}
+button.step:nth-of-type(5n+1){background:#1f7a74}
+button.step:nth-of-type(5n+2){background:#7b3f61}
+button.step:nth-of-type(5n+4){background:#a86412}
+button.step:nth-of-type(5n){background:#3f6b35}
+button.go:nth-of-type(n){background:#c8553d;border-color:#c8553d}
+@media(prefers-reduced-motion:no-preference){
+.scene .b1{animation:float 2.6s ease-in-out infinite}
+.scene .b2{animation:float 2.6s ease-in-out 1.3s infinite}
+button.step{animation:slide .6s both}
+button.step:nth-of-type(2n){animation-name:slide2}}
+@keyframes float{50%{transform:translateY(-9px)}}
+@keyframes slide{from{opacity:0;transform:translateX(-60px)}}
+@keyframes slide2{from{opacity:0;transform:translateX(60px)}}
+.homelink{display:block;text-align:center;border:2px solid var(--acc);color:var(--acc);border-radius:14px;padding:12px;margin:12px 0;font-weight:800;text-decoration:none}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Titan Sales">
+<meta name="theme-color" content="#0d1117">
+</head>
+<body>
+<p style="max-width:680px;margin:auto;padding:12px 24px 0"><a href="index.html" style="color:inherit">← Home</a></p>
+<main id="app"></main>
+<script>
+const L=[
+['Introduction','Say who you are, who you’re with and why you’re there. Be brief, friendly and clear.','Say your introduction out loud in under 15 seconds.'],
+['Presentation','Show how the product fits what the customer cares about. Leave out the rest.','Turn one feature into a sentence starting “You said…”.'],
+['Short story','Give a brief, true example of why this matters to someone like them, then hand the conversation back with a question.','Tell a true example in three sentences or fewer.'],
+['Close','Ask clearly for the next step. If it’s a no, respect the answer.','Write a closing question with a date in it.'],
+['Rehash','After they say yes, go back over what they agreed, what it costs and what happens next. Check they’re happy.','Recap a pretend order in plain words.']];
+const S=[
+[['“I’ve only got a minute. What’s this about?”',['I noticed you’re hiring reps. How are you getting new starters up to speed?',2,'Specific reason, then a question.'],['We help companies like yours train sales teams. Can I explain how?',1,'Relevant, but generic and about you.'],['No problem, I’ll send over our brochure for you to read.',0,'You gave up the conversation.']],
+['“We handle training ourselves.”',['Makes sense. What’s the hardest part of doing it in-house?',2,'Accepts it and opens a gap.'],['Great. Would it be worth comparing that with what we offer?',1,'Too early to compare.'],['Most in-house training misses things that ours covers.',0,'Criticising them invites a defence.']]],
+[['“Our follow-up is a bit hit and miss.”',['Can you talk me through what happened with a recent lead?',2,'A real example gets real detail.'],['Would a tool that reminds your team help with that?',1,'A solution before you understand.'],['That’s common. Our system fixes exactly that problem.',0,'Pitching ends discovery.']],
+['“A big enquiry sat for a week and went elsewhere.”',['What did losing that one mean for you?',2,'Now they weigh the cost.'],['How often would you say that sort of thing happens?',1,'Useful, but explore the impact too.'],['That would never happen with our reminders in place.',0,'An overpromise that can sound like blame.']]],
+[['“So why would this help us?”',['You said leads go cold. This flags each one the day it’s due.',2,'Their problem, then the feature.'],['It has reminders, reports and a dashboard for managers.',1,'True, but a feature list.'],['It’s the leading choice and teams tend to love it.',0,'Vague claims prove nothing.']],
+['“Does it do invoicing?”',['No, it doesn’t. Is that essential, or is follow-up the priority?',2,'Honest, then back to the need.'],['Not at the moment. It’s mainly built around follow-up.',1,'Honest, but you didn’t check it matters.'],['I’m sure we can sort something out for you there.',0,'Never imply what you can’t deliver.']]],
+[['“It’s too expensive.”',['What are you comparing it against?',2,'Find the real concern first.'],['I understand. It does pay for itself fairly quickly.',1,'Unproven until you know their numbers.'],['I could take 20% off if you sign up today.',0,'Discounting early cuts your value.']],
+['“Honestly, my team won’t use it.”',['What’s stopped them using things before?',2,'Digs into the cause.'],['It’s very easy to use, and we include training.',1,'May not be their reason.'],['If you tell them to, I’m sure they’ll get used to it.',0,'Dismisses a real risk.']]],
+[['“That all sounds good.”',['Shall we set up a two-week trial starting Monday?',2,'Clear step with a date.'],['Great. Would you like me to send a proposal over?',1,'A step, but no date.'],['Brilliant. Have a think and let me know.',0,'No next step.']],
+['“I need to run it past my director.”',['What will they want to know? Could we meet them together this week?',2,'Helps them and keeps momentum.'],['Of course. I’ll give you a call next week to see.',1,'Polite, but you learn nothing.'],['The price may change if you don’t decide today.',0,'False pressure destroys trust.']]]];
+S.splice(1,3,S[2],
+[['“Why are you telling me this?”',['A team I know was losing leads because nobody chased them. Is that ever an issue here?',2,'Short, relevant and hands it back.'],['Lots of our customers have found it really useful so far.',1,'Too vague to picture.'],['Let me tell you how our company first got started years ago.',0,'Your history isn’t their problem.']],
+['“Did it actually work for them?”',['It helped them see who to chase. What would you want it to do for you?',2,'Modest, then back to their need.'],['Yes, they were pleased with how it went for the team.',1,'Fine, but you stopped there.'],['It doubled their sales, and yours would double too.',0,'Never promise or invent results.']]],
+[['“So what am I getting again?”',['Follow-up reminders for your team, at the monthly price we discussed. Have I got that right?',2,'Clear, complete and checked.'],['The full package, with everything we talked through.',1,'Too vague to confirm.'],['Don’t worry, it’s all written in the small print.',0,'That destroys trust.']],
+['“Is there a minimum term?”',['Let’s check the terms together now so you know exactly what applies.',2,'Accurate and open.'],['I believe it’s flexible, but I can confirm that later.',1,'Confirm it while you’re still with them.'],['No, you can cancel whenever you like, no problem.',0,'Never guess about terms.']]]);
+[S[3],S[4]]=[S[4],S[3]];
+const KEY='course-steps2',app=document.getElementById('app');
+let done=[];
+try{done=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
+const add=(tag,text,cls)=>{const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;app.append(e);return e};
+const PAY='';
+function webinar(){
+app.textContent='';add('button','Back to lessons').onclick=home;
+add('div','🏆 You passed! Welcome to the team.','hero');
+add('h1','Join the live webinar');add('p','Take your five steps from the screen into a live online session.');
+[['👋','Introduction'],['🎯','Presentation'],['💬','Short story'],['🤝','Close'],['🔁','Rehash']].forEach(([icon,name])=>add('div',icon+'  '+name+'  ✅','tile'));
+add('div','📅 Date to be confirmed','hero');
+if(PAY){const a=add('a','Pay for the webinar →');a.href=PAY;a.target='_blank';a.rel='noopener'}else{const note=add('p','');note.setAttribute('role','status');const b=add('button','Pay for the webinar (demo) →','primary go');app.insertBefore(b,note);b.onclick=()=>{note.textContent='Demo only: no payment has been taken and no place is booked.'}}
+scrollTo(0,0);
+}
+function home(){
+app.textContent='';add('h1','Titan Academy of Sales');add('p','Train. Thrive. Triumph.');add('h2','5 steps to a conversation');add('small',done.length+' of '+L.length+' lessons passed');
+const p=add('progress','');p.max=L.length;p.value=done.length;
+if(done.length===L.length)add('button','Book your webinar →','primary go').onclick=webinar;
+add('div','','scene').innerHTML='<svg viewBox="0 0 320 150" role="img" aria-label="Two people having a conversation"><circle cx="270" cy="34" r="24" fill="#f2b134"/><g fill="#c8553d"><circle cx="62" cy="78" r="22"/><path d="M24 150c0-52 76-52 76 0z"/></g><g fill="#1f7a74"><circle cx="252" cy="82" r="22"/><path d="M214 150c0-50 76-50 76 0z"/></g><g class="b1"><path d="M88 18h80v36h-56l-18 14V54h-6z" fill="#7b3f61"/><g fill="#fff"><circle cx="108" cy="36" r="4"/><circle cx="128" cy="36" r="4"/><circle cx="148" cy="36" r="4"/></g></g><g class="b2"><path d="M148 68h76v34h-6v14l-16-14h-54z" fill="#f2b134"/><path d="M172 85l9 8 18-17" fill="none" stroke="#3b281e" stroke-width="5"/></g></svg>';
+const next=L.findIndex((l,i)=>!done.includes(i));
+add('button',next<0?'All passed. Replay step 1 →':(done.length?'Continue':'Begin')+': '+L[next][0]+' →','primary go').onclick=()=>lesson(Math.max(next,0));
+L.forEach((l,i)=>add('button',(done.includes(i)?'✅ ':['👋 ','🎯 ','💬 ','🤝 ','🔁 '][i])+(i+1)+'. '+l[0]+' →','step').onclick=()=>lesson(i));
+}
+function lesson(i){
+const [title,body,task]=L[i];let turn=0,score=0;
+app.textContent='';add('button','Back to lessons').onclick=home;
+add('h2',title);add('p',body);add('p','Practice: '+task,'task');add('h2','Role-play');
+function ask(){
+const [line,...replies]=S[i][turn],buttons=[];
+add('p','Customer: '+line,'task');
+replies.sort(()=>Math.random()-.5).forEach(([text,pts,why])=>{const b=add('button',text);buttons.push(b);b.onclick=()=>{
+buttons.forEach(x=>x.disabled=true);b.textContent='You: '+text;score+=pts;
+add('p',['Poor move. ','Okay. ','Strong. '][pts]+why);
+const last=++turn===S[i].length;
+const next=add('button',last?'See score':'Customer replies','primary');
+next.onclick=()=>{next.remove();last?finish():ask()}}});
+}
+function finish(){
+const pass=score>=3;
+add('h2','Score: '+score+' out of 4');add('p',pass?'Lesson passed.':'You need 3 to pass.');
+if(pass&&!done.includes(i)){done.push(i);try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}}
+if(done.length===L.length)add('button','Continue to your webinar →','primary').onclick=webinar;
+add('button','Try again').onclick=()=>{lesson(i);scrollTo(0,0)};
+if(i+1<L.length)add('button','Next lesson','primary').onclick=()=>{lesson(i+1);scrollTo(0,0)};
+}
+ask();
+}
+home();
+</script>
+</body>
+</html>
